@@ -1,8 +1,0 @@
-# Static HTML/CSS site (no framework, no package manager).
-# The page lives in the "Mi Veterinaria Shilito´s" folder, but the logo it
-# references (logo.1.png) sits at the repository root. The build step gathers
-# both into a single `dist` folder so the page and its relative asset paths
-# resolve correctly at the site root.
-[build]
-  command = "rm -rf dist && mkdir -p dist && cp -R Mi\\ Veterinaria\\ Shilito*/. dist/ && cp logo.1.png dist/"
-  publish = "dist"
